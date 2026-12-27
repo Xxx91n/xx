@@ -11,3 +11,4 @@
 
 每次写作/输出文档, 都要使用一遍 ~//.agents//skills//writing-humanize
 每次完成一个大目标之后, 都要重复使用 ~//.agents//skills//code-review, 以确保内容没有偏离初始目标和出现错误
+论文写作skills，请查看 ~//.claude//skills//README.md
