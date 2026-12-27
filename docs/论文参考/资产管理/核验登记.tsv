@@ -1,0 +1,6 @@
+日期	平台	查询或定位	证据编号	断言	判定	处理
+2026-12-27	Consensus及原文	BeyondSWE DepMigrate software engineering web search	E01	31.2%是题目退步率	不支持	图4以模型和任务类别配对
+2026-12-27	Consensus及原文	API migration code generation updated libraries CodeUpdateArena	E04	新旧实现差异可检查测试敏感度	部分支持	合成任务的判准不直接用于双版本兼容解
+2026-12-27	Consensus及原文	Python library version dependency migration benchmark version specific code generation VersiCode LibEval	E05/E06/E07	版本信息和检索可以分开考察	支持	参照E05表3设置条件，保留不同任务定义
+2026-12-27	Consensus及原文	AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents	E08	效用与安全应分别测量	支持	图6与图9，不外推到本系统效果
+2026-12-27	Firecrawl	Search正文及OpenAPI	厂商调研	域名纳入排除可同时使用	无法判断	同页冲突，等待实测
