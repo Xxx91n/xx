@@ -1,0 +1,2 @@
+# 检出字节与入库 blob 一致：文本一律 LF（优先于 core.autocrlf），二进制由 auto 识别不转换。
+* text=auto eol=lf

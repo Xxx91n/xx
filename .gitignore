@@ -1,0 +1,13 @@
+/vendor/
+node_modules/
+/tools/venvs/
+__pycache__/
+*.pyc
+
+# secrets — never commit env files
+.env
+.env.*
+*.env
+!.env.example
+
+.temp/
