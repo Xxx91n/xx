@@ -1,0 +1,7 @@
+编号	题名	首位作者	年份	出处	链接	原文定位
+T01	StreamingQA: A Benchmark for Adaptation to New Knowledge over Time in Question Answering Models	Adam Liška	2022	ICML, PMLR 162	https://proceedings.mlr.press/v162/liska22a.html	表3、图4–5、附录表6
+T02	A Question Answering Dataset for Temporal-Sensitive Retrieval-Augmented Generation	Ziyang Chen	2025	Scientific Data 12, 1855	https://doi.org/10.1038/s41597-025-06098-y	表2–4、Technical Validation
+T03	VersionRAG: Version-Aware Retrieval-Augmented Generation for Evolving Documents	Linus Stuhlmann	2026	arXiv v2（首发2025）	https://arxiv.org/abs/2510.08109v2	表1–4、附录表16
+T04	TimelyRAG: Semantic-Temporal Hybrid Retrieval for Time-Critical Question Answering in Overlapping-Evolving Documents	Youngeun Nam	2026	arXiv v1	https://arxiv.org/abs/2609.11572v1	§3.3、图3、表1、3–4
+T05	MemConflict: Evaluating Long-Term Memory Systems Under Memory Conflicts	Zhen Tao	2026	arXiv v1	https://arxiv.org/abs/2605.20926v1	§3.7、式12、表2–5
+T06	Stale, Misattributed, or Late: Where Personal Memory Fails Before Generation	Haonan Deng	2026	arXiv v1	https://arxiv.org/abs/2610.10265v1	表1–4及 Arms and inference

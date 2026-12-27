@@ -1,0 +1,10 @@
+编号	题名	首位作者	年份	出处	链接	原文定位
+B01	基于静态分析的Python第三方库API兼容性问题检测方法	沈阚	2025	软件学报 36(4), 1435–1460	https://www.jos.org.cn/html/2025/4/7224.htm	表4、§4.2、表8–9、例13–14
+B02	PCART: Automated Repair of Python API Parameter Compatibility Issues	Shuai Zhang	2026	IEEE Transactions on Software Engineering 52, 723–753	https://doi.org/10.1109/TSE.2025.3646150	arXiv:2406.03839v6 式6、表X、表XII
+B03	SWE-Bench+: Enhanced Coding Benchmark for LLMs	Reem Aleithan	2024	arXiv v2	https://arxiv.org/abs/2410.06992v2	表1–2
+B04	UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench	Boxi Yu	2025	ACL	https://aclanthology.org/2025.acl-long.189/	§4.1–4.3、附录榜单表1–2
+B05	SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark	Boxi Yu	2026	arXiv v1	https://arxiv.org/abs/2603.00520v1	表2、§4.4.1、附录A.11.1
+B06	SWE-bench Goes Live!	Linghao Zhang	2025	arXiv v2	https://arxiv.org/abs/2505.23419v2	§3.2–3.4、表2–4
+B07	SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents	Ibragim Badertdinov	2025	NeurIPS Datasets and Benchmarks	https://arxiv.org/abs/2505.20411v2	§3.2–3.3、表1–2、附录F
+B08	The McNemar test for binary matched-pairs data: mid-p and asymptotic are better than exact conditional	Morten Wang Fagerland	2013	BMC Medical Research Methodology 13, 91	https://pmc.ncbi.nlm.nih.gov/articles/PMC3716987/	Methods、表3–4、Results
+B09	Confidence Intervals for Difference in Proportions for Matched Pairs Compatible with Exact McNemar’s or Sign Tests	Michael P. Fay	2021	Statistics in Medicine 40(5), 1147–1159	https://pmc.ncbi.nlm.nih.gov/articles/PMC9447366/	§2–5、Discussion、doi:10.1002/sim.8829

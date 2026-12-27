@@ -1,0 +1,9 @@
+编号	题名	首位作者	年份	出处	链接	原文定位
+C01	Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection	Akari Asai	2024	ICLR	https://iclr.cc/virtual/2024/poster/18095	公开作者稿 arXiv:2310.11511v1 §3、表1、§4.1–4.3、表2
+C02	Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity	Soyeong Jeong	2024	NAACL 2024 (Vol. 1), 7036–7050	https://aclanthology.org/2024.naacl-long.389/	§3.2、§4.1–4.4、表1–3（7040–7043页）
+C03	Attribute or Abstain: Large Language Models as Long Document Assistants	Jan Buchmann	2024	EMNLP 2024, 8113–8140	https://aclanthology.org/2024.emnlp-main.463/	§4.2、§5.3、表1、4、图4（8116、8119–8121页）、附录B
+C04	When to Speak, When to Abstain: Contrastive Decoding with Abstention	Hyuhng Joon Kim	2025	ACL 2025 (Vol. 1), 9710–9730	https://aclanthology.org/2025.acl-long.479/	§3–5、图4、表1、附录表4（9712–9715、9724页）
+C05	Benchmarking Large Language Models in Retrieval-Augmented Generation	Jiawei Chen	2024	AAAI 38(16), 17754–17762	https://doi.org/10.1609/aaai.v38i16.29728	Data Construction、Evaluation Metrics、表1、3、7（17757–17760页）
+C06	ClashEval: Quantifying the tug-of-war between an LLM’s internal prior and external evidence	Kevin Wu	2024	NeurIPS 37, Datasets and Benchmarks	https://proceedings.neurips.cc/paper_files/paper/2024/hash/3aa291abc426d7a29fb08418c1244177-Abstract-Datasets_and_Benchmarks_Track.html	§3.1–3.3、表1–2、§4.2、附录表4
+C07	Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models	Fei Wang	2025	ACL 2025 (Vol. 1), 30553–30571	https://aclanthology.org/2025.acl-long.1476/	§3–5、表1、图6（30555–30559页）、附录B及表5（30569–30570页）
+C08	Correctness is not Faithfulness in Retrieval Augmented Generation Attributions	Jonas Wallat	2025	ACM SIGIR ICTIR, 22–32	https://doi.org/10.1145/3731120.3744592	作者稿 arXiv:2412.18004v1 §4–6、表1、图3（11页）

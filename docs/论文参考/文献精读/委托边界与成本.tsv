@@ -1,0 +1,8 @@
+编号	题名	首位作者	年份	出处	链接	原文定位
+D01	AgentBound: Securing Execution Boundaries of AI Agents	Christoph Bühler	2026	Proceedings of the ACM on Software Engineering 3(FSE), 2141–2164, FSE096	https://doi.org/10.1145/3808103	arXiv:2510.21236v3 §3、§4.1.1–4.1.4 图3、§4.2 图5–6、§4.3 图7、§5
+D02	Why Do Multi-Agent LLM Systems Fail?	Mert Cemri	2025	NeurIPS 2025 Datasets & Benchmarks	https://neurips.cc/virtual/2025/poster/121528	arXiv:2503.13657v3 §3 表1–2、§4 图1、图3、§5 图4、附录H
+D03	Towards a Science of Scaling Agent Systems	Yubin Kim	2026	arXiv:2512.08296v3（首次提交 2025）	https://arxiv.org/abs/2512.08296v3	§3 表1–2、§4 图2与表5、§4.5 表14–15、§5
+D04	Demystifying LLM-Based Software Engineering Agents	Chunqiu Steven Xia	2025	Proceedings of the ACM on Software Engineering 2(FSE), 801–824	https://doi.org/10.1145/3715754	arXiv:2407.01489v2 §5 表1、表4、§6.2 图9、§6.3 表6、§7
+D05	ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities	Jiarui Lu	2025	Findings of the Association for Computational Linguistics: NAACL 2025, 1160–1183	https://aclanthology.org/2025.findings-naacl.65/	§2.3、§3 表4、§4 表5、§7、附录A.7、图17
+D06	τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains	Shunyu Yao	2024	arXiv:2406.12045v1	https://arxiv.org/abs/2406.12045v1	§3 奖励与 pass^k、§5.1 表2与图4、§5.2 图5
+D07	AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents	Haoyu Wang	2026	ICSE 2026, 2938–2950	https://doi.org/10.1145/3744916.3764546	arXiv:2503.18666v3 §3–4、§5 表4、§5.5、§6.3
