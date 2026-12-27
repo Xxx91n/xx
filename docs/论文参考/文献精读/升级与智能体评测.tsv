@@ -1,0 +1,9 @@
+编号	题名	首位作者	年份	出处	链接	原文定位
+E01	BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?	Guoxin Chen	2026	arXiv	https://arxiv.org/abs/2603.03194v2	§3、§5.3 图4、表3
+E02	SWE-bench: Can Language Models Resolve Real-World GitHub Issues?	Carlos E. Jimenez	2024	ICLR	https://arxiv.org/abs/2310.06770v3	图1、附录A.4
+E03	SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering	John Yang	2024	NeurIPS	https://arxiv.org/abs/2405.15793v3	表3、图5
+E04	CodeUpdateArena: Benchmarking Knowledge Editing on API Updates	Zeyu Leo Liu	2025	arXiv v3	https://arxiv.org/abs/2407.06249v3	§3、表1、表4
+E05	LibEvolutionEval: A Benchmark and Study for Version-Specific Code Generation	Sachit Kuhar	2025	NAACL	https://aclanthology.org/2025.naacl-long.348/	预印本2412.04478v1 表1、3、4
+E06	GitChameleon 2.0: Evaluating AI Code Generation Against Python Library Version Incompatibilities	Diganta Misra	2025	arXiv v2	https://arxiv.org/abs/2507.12367v2	第3页、表1、4
+E07	VersiCode: Towards Version-controllable Code Generation	Tongtong Wu	2024	arXiv	https://arxiv.org/abs/2406.07411v2	§2 图2、§3–4
+E08	AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents	Edoardo Debenedetti	2024	NeurIPS Datasets and Benchmarks	https://arxiv.org/abs/2406.13352v3	图1、6、9

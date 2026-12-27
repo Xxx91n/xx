@@ -1,0 +1,6 @@
+编号	题名	首位作者	年份	出处	链接	原文定位
+R01	Synthesizing scientific literature with retrieval-augmented language models	Akari Asai	2026	Nature 650(8103): 857–863	https://doi.org/10.1038/s41586-025-10072-4	Methods · OpenScholar retrieval pipeline / Inference: self-reflective iterative RAG；Extended Data Fig. 1；Ablations of inference components / Ablations of retrieval；Extended Data Table 2；Limitations
+R02	Reciprocal rank fusion outperforms Condorcet and individual rank learning methods	Gordon V. Cormack	2009	ACM SIGIR: 758–759	https://doi.org/10.1145/1571941.1572114	§1 Reciprocal Rank Fusion；表 1–3；§2 Discussion
+R03	Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions	Harsh Trivedi	2023	ACL (Vol. 1): 10014–10037	https://aclanthology.org/2023.acl-long.557/	§3–4；图 2、Retrieval Metric（10017–10018 页）；§5、图 3–4（10019 页）；Limitations（10022–10023 页）
+R04	Active Retrieval Augmented Generation	Zhengbao Jiang	2023	EMNLP: 7969–7992	https://aclanthology.org/2023.emnlp-main.495/	§3、图 1–3；§6、表 1–3、5、图 5；§9 Limitations（7975–7977 页）
+R05	Enabling Large Language Models to Generate Text with Citations	Tianyu Gao	2023	EMNLP: 6465–6488	https://aclanthology.org/2023.emnlp-main.398/	§3.3、图 3（6468–6469 页）；§5、表 4（6470 页）；§6 Human Evaluation、Limitations（6473–6474 页）
