@@ -1,0 +1,134 @@
+TY  - CONF
+ID  - JD01
+KW  - JD01
+TI  - Evaluating Models’ Local Decision Boundaries via Contrast Sets
+AU  - Gardner, Matt
+AU  - Artzi, Yoav
+AU  - Basmov, Victoria
+AU  - Berant, Jonathan
+AU  - Bogin, Ben
+AU  - Chen, Sihao
+AU  - Dasigi, Pradeep
+AU  - Dua, Dheeru
+AU  - Elazar, Yanai
+AU  - Gottumukkala, Ananth
+AU  - Gupta, Nitish
+AU  - Hajishirzi, Hannaneh
+AU  - Ilharco, Gabriel
+AU  - Khashabi, Daniel
+AU  - Lin, Kevin
+AU  - Liu, Jiangming
+AU  - Liu, Nelson F.
+AU  - Mulcaire, Phoebe
+AU  - Ning, Qiang
+AU  - Singh, Sameer
+AU  - Smith, Noah A.
+AU  - Subramanian, Sanjay
+AU  - Tsarfaty, Reut
+AU  - Wallace, Eric
+AU  - Zhang, Ally
+AU  - Zhou, Ben
+PY  - 2020
+T2  - Findings of EMNLP 2020
+DO  - 10.18653/v1/2020.findings-emnlp.117
+SP  - 1307
+EP  - 1323
+UR  - https://aclanthology.org/2020.findings-emnlp.117/
+ER  -
+
+TY  - CONF
+ID  - JD02
+KW  - JD02
+TI  - Beyond Accuracy: Behavioral Testing of NLP Models with CheckList
+AU  - Ribeiro, Marco Tulio
+AU  - Wu, Tongshuang
+AU  - Guestrin, Carlos
+AU  - Singh, Sameer
+PY  - 2020
+T2  - ACL 2020
+DO  - 10.18653/v1/2020.acl-main.442
+SP  - 4902
+EP  - 4912
+UR  - https://aclanthology.org/2020.acl-main.442/
+ER  -
+
+TY  - CONF
+ID  - JD03
+KW  - JD03
+TI  - LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression
+AU  - Jiang, Huiqiang
+AU  - Wu, Qianhui
+AU  - Luo, Xufang
+AU  - Li, Dongsheng
+AU  - Lin, Chin-Yew
+AU  - Yang, Yuqing
+AU  - Qiu, Lili
+PY  - 2024
+T2  - ACL 2024 (Volume 1: Long Papers), 1658–1677
+DO  - 10.18653/v1/2024.acl-long.91
+SP  - 1658
+EP  - 1677
+UR  - https://aclanthology.org/2024.acl-long.91/
+ER  -
+
+TY  - CONF
+ID  - JD04
+KW  - JD04
+TI  - Controlling Risk of Retrieval-augmented Generation: A Counterfactual Prompting Framework
+AU  - Chen, Lu
+AU  - Zhang, Ruqing
+AU  - Guo, Jiafeng
+AU  - Fan, Yixing
+AU  - Cheng, Xueqi
+PY  - 2024
+T2  - Findings of the Association for Computational Linguistics: EMNLP 2024, 2380–2393
+DO  - 10.18653/v1/2024.findings-emnlp.133
+SP  - 2380
+EP  - 2393
+UR  - https://aclanthology.org/2024.findings-emnlp.133/
+ER  -
+
+TY  - JOUR
+ID  - JD05
+KW  - JD05
+TI  - Exploring Contrast Consistency of Open-Domain Question Answering Systems on Minimally Edited Questions
+AU  - Zhang, Zhihan
+AU  - Yu, Wenhao
+AU  - Ning, Zheng
+AU  - Ju, Mingxuan
+AU  - Jiang, Meng
+PY  - 2023
+JO  - TACL 11
+DO  - 10.1162/tacl_a_00591
+SP  - 1082
+EP  - 1096
+UR  - https://aclanthology.org/2023.tacl-1.61/
+ER  -
+
+TY  - CONF
+ID  - JD06
+KW  - JD06
+TI  - Sufficient Context: A New Lens on Retrieval Augmented Generation Systems
+AU  - Joren, Hailey
+AU  - Zhang, Jianyi
+AU  - Ferng, Chun-Sung
+AU  - Juan, Da-Cheng
+AU  - Taly, Ankur
+AU  - Rashtchian, Cyrus
+PY  - 2025
+T2  - ICLR 2025，作者稿 v3
+UR  - https://arxiv.org/abs/2411.06037v3
+ER  -
+
+TY  - UNPB
+ID  - JD07
+KW  - JD07
+TI  - Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs
+AU  - Wang, Yian
+AU  - Goyal, Agam
+AU  - Chandrasekharan, Eshwar
+AU  - Sundaram, Hari
+PY  - 2026
+T2  - arXiv v1
+UR  - https://arxiv.org/abs/2608.29028v1
+ER  -

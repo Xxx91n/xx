@@ -1,0 +1,6 @@
+编号	题名	首位作者	年份	出处	链接	原文定位
+JD01	Evaluating Models’ Local Decision Boundaries via Contrast Sets	Matt Gardner	2020	Findings of EMNLP 2020	https://aclanthology.org/2020.findings-emnlp.117/	表2与表注，NLVR2行
+JD02	Beyond Accuracy: Behavioral Testing of NLP Models with CheckList	Marco Tulio Ribeiro	2020	ACL 2020	https://aclanthology.org/2020.acl-main.442/	表3，阅读理解不变性测试
+JD05	Exploring Contrast Consistency of Open-Domain Question Answering Systems on Minimally Edited Questions	Zhihan Zhang	2023	TACL 11	https://aclanthology.org/2023.tacl-1.61/	表3，DPR BASE 无增强
+JD06	Sufficient Context: A New Lens on Retrieval Augmented Generation Systems	Hailey Joren	2025	ICLR 2025，作者稿 v3	https://arxiv.org/abs/2411.06037v3	表2与表后解释
+JD07	Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs	Yian Wang	2026	arXiv v1	https://arxiv.org/abs/2608.29028v1	表1定义与表2压缩实验

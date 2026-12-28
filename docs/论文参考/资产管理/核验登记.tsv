@@ -4,3 +4,11 @@
 2026-12-27	Consensus及原文	Python library version dependency migration benchmark version specific code generation VersiCode LibEval	E05/E06/E07	版本信息和检索可以分开考察	支持	参照E05表3设置条件，保留不同任务定义
 2026-12-27	Consensus及原文	AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents	E08	效用与安全应分别测量	支持	图6与图9，不外推到本系统效果
 2026-12-27	Firecrawl	Search正文及OpenAPI	厂商调研	域名纳入排除可同时使用	无法判断	同页冲突，等待实测
+2026-12-28	Consensus、ACL	Q10[1] 2020.findings-emnlp.117 表2	JD01	整组一致性要求组内全对	支持	保留单题与双题两种分母
+2026-12-28	Consensus、ACL	Q11[1] 2020.acl-main.442 表3	JD02	无关句也可能使回答改变	支持	增加稳定族和普通改写
+2026-12-28	ACL	2024.acl-long.91 表1、3及图7	JD03	压缩可能损坏数字	支持	检查版本号与句位，单例不推算频率
+2026-12-28	ACL	2024.findings-emnlp.133 表3、5	JD04	覆盖下降必然伴随风险降低	不支持	保留RC-NQ反例，按可评项另报误拒
+2026-12-28	Consensus、ACL	Q10[7] 2023.tacl-1.61 表3	JD05	检索排序差异可与读题差异混在一起	部分支持	固定证据后检验交接，不能跨集推断效应
+2026-12-28	Consensus、作者稿	Q12[1] 2411.06037v3 表2	JD06	答对足以证明资料充分	不支持	分开评分事实与决策
+2026-12-28	Consensus、作者稿	Q13[3] 2608.29028v1 表1、2	JD07	操作事实与使用限制可分项评估	支持	迁移标注思路，不移用隐私实验分值
+2026-12-28	Consensus	Q12[4]、Q13[2]、Q13[6]	候选	可据回取摘要直接引用效果	无法判断	未核全文，排除数值与效果结论。查询及链接见方案丁/检索回取.tsv
