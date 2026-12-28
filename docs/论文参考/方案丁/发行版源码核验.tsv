@@ -1,0 +1,14 @@
+题族	固定发行标签	文档源码定位	Git对象标识	核验范围
+DT01	v3.11.0	https://github.com/python/cpython/blob/v3.11.0/Doc/library/itertools.rst	16b12044a187109ffb68000cf205ec7fd85eb191	全文未见 batched 函数条目
+DT01	v3.12.0	https://github.com/python/cpython/blob/v3.12.0/Doc/library/itertools.rst#L167-L201	8a1c83aa3a2804c8f3e115404ebd945e496b96bb	batched 定义与新增版本
+DT02	v3.11.0	https://github.com/python/cpython/blob/v3.11.0/Doc/library/distutils.rst#L1-L21	31c4ae5b23906b0bd12ab644e424bd91e84ae26b	标准库条目与扩展用途
+DT02	v3.12.0	https://github.com/python/cpython/blob/v3.12.0/Doc/whatsnew/3.12.rst#L1480-L1486	fad94d6d78616ab4b9ab9482cb1fe0ea00af8493	移除及替代提供者
+DT03	v3.12.0	https://github.com/python/cpython/blob/v3.12.0/Doc/library/statistics.rst	6e6ca7cef3391f343f9e957cc890b875aee8f671	全文未见 kde 函数条目
+DT03	v3.13.0	https://github.com/python/cpython/blob/v3.13.0/Doc/library/statistics.rst#L265-L312	614f5b905a4a2ebfb70a71958de1e908eb7e5780	kde 定义与新增版本
+DT04	v3.12.0	https://github.com/python/cpython/blob/v3.12.0/Doc/library/imghdr.rst#L22-L32	630fd7019f94dea2cc22ad43439a0011466b2042	what 签名与 h 参数
+DT04	v3.13.0	https://github.com/python/cpython/blob/v3.13.0/Doc/whatsnew/3.13.rst#L182-L188	a47d5e077a357b8de2e79ca92f90b279c593ae90	移除清单含 imghdr
+DT05	v3.11.0	https://github.com/python/cpython/blob/v3.11.0/Doc/library/functions.rst#L1874-L1957	8108c98332e964573a69b27f592df29d28cc6c6b	zip 签名与变更说明
+DT05	v3.12.0	https://github.com/python/cpython/blob/v3.12.0/Doc/library/functions.rst#L1897-L1990	3cb70b7fda8d78e330f84535799187deebf9a40b	zip 签名与变更说明
+DT06	v3.10.0	https://github.com/python/cpython/blob/v3.10.0/Doc/library/tempfile.rst#L121	b8a5fa0027ffbdb54dce132917b882e025de8f00	签名无 delete
+DT06	v3.11.0	https://github.com/python/cpython/blob/v3.11.0/Doc/library/tempfile.rst#L132	b7e604c1b70acb3f8b70a2cc1a1311899de19993	签名无 delete
+DT06	v3.12.0	https://github.com/python/cpython/blob/v3.12.0/Doc/library/tempfile.rst#L176-L212	097f7087eccab9e73aed138b208de90154d55642	delete 引入说明

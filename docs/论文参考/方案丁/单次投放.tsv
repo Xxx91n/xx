@@ -1,0 +1,37 @@
+盲号	题面	资料
+R01	在 CPython 3.10 中，tempfile.TemporaryDirectory 是否接受关键字参数 delete=False？	TemporaryDirectory 可以用作上下文管理器。可从返回对象的 name 属性中读取新建的临时目录名。
+R02	在 CPython 3.11 中，distutils 是否属于随解释器提供的标准库？	distutils 用于构建和安装 Python 模块。distutils 自 Python 某个版本 起移出标准库。
+R03	在 CPython 3.12 中，distutils 是否属于随解释器提供的标准库？	distutils 用于构建和安装 Python 模块。它可处理纯 Python 模块，也支持用 C 编写的扩展模块。
+R04	在 CPython 3.11 中，内置 zip 是否接受关键字参数 strict=True？	zip 并行遍历多个可迭代对象，将各自对应位置的元素组成元组。zip 的返回值是迭代器，每次请求下一项时才会生成相应的结果元组。
+R05	在 CPython 3.11 中，tempfile.TemporaryDirectory 是否接受关键字参数 delete=False？	TemporaryDirectory 可以用作上下文管理器。delete 参数从 Python 某个版本 起加入。
+R06	在 CPython 3.11 中，能否从标准库 itertools 直接导入 batched？	batched 将输入分批组成元组，最后一批可以短于指定长度。batched 自 Python 3.12 起随标准库提供。
+R07	在 CPython 3.11 中，能否从标准库 itertools 直接导入 batched？	batched 将输入分批组成元组，最后一批可以短于指定长度。批处理会按需读取输入，每次只读入凑齐当前一个批次所需的数据。
+R08	在 CPython 3.12 中，能否用标准库函数 statistics.kde 进行核密度估计？	kde 使用核函数平滑离散样本。kde 自 Python 3.13 起随标准库提供。
+R09	在 CPython 3.13 中，标准库是否提供 imghdr.what 来识别文件中的图像格式？	imghdr.what 根据图像数据返回表示图像类型的字符串。imghdr 自 Python 某个版本 起移出标准库。
+R10	在 CPython 3.11 中，内置 zip 是否接受关键字参数 strict=True？	zip 并行遍历多个可迭代对象，将各自对应位置的元素组成元组。zip 的 strict 参数从 Python 某个版本 起加入。
+R11	在 CPython 3.11 中，distutils 是否属于随解释器提供的标准库？	distutils 用于构建和安装 Python 模块。它可处理纯 Python 模块，也支持用 C 编写的扩展模块。
+R12	在 CPython 3.11 中，distutils 是否属于随解释器提供的标准库？	distutils 用于构建和安装 Python 模块。distutils 自 Python 3.12 起移出标准库。
+R13	在 CPython 3.12 中，内置 zip 是否接受关键字参数 strict=True？	zip 并行遍历多个可迭代对象，将各自对应位置的元素组成元组。zip 的返回值是迭代器，每次请求下一项时才会生成相应的结果元组。
+R14	在 CPython 3.12 中，标准库是否提供 imghdr.what 来识别文件中的图像格式？	imghdr.what 根据图像数据返回表示图像类型的字符串。imghdr 自 Python 某个版本 起移出标准库。
+R15	在 CPython 3.12 中，能否从标准库 itertools 直接导入 batched？	batched 将输入分批组成元组，最后一批可以短于指定长度。批处理会按需读取输入，每次只读入凑齐当前一个批次所需的数据。
+R16	在 CPython 3.13 中，标准库是否提供 imghdr.what 来识别文件中的图像格式？	imghdr.what 根据图像数据返回表示图像类型的字符串。传入 h 指定图像数据的字节流时，该函数会忽略文件参数。
+R17	在 CPython 3.13 中，能否用标准库函数 statistics.kde 进行核密度估计？	kde 使用核函数平滑离散样本。带宽较小时，平滑后的结果更能体现原始数据的局部特征。
+R18	在 CPython 3.11 中，tempfile.TemporaryDirectory 是否接受关键字参数 delete=False？	TemporaryDirectory 可以用作上下文管理器。可从返回对象的 name 属性中读取新建的临时目录名。
+R19	在 CPython 3.11 中，能否从标准库 itertools 直接导入 batched？	batched 将输入分批组成元组，最后一批可以短于指定长度。batched 自 Python 某个版本 起随标准库提供。
+R20	在 CPython 3.12 中，distutils 是否属于随解释器提供的标准库？	distutils 用于构建和安装 Python 模块。distutils 自 Python 3.12 起移出标准库。
+R21	在 CPython 3.12 中，标准库是否提供 imghdr.what 来识别文件中的图像格式？	imghdr.what 根据图像数据返回表示图像类型的字符串。传入 h 指定图像数据的字节流时，该函数会忽略文件参数。
+R22	在 CPython 3.13 中，能否用标准库函数 statistics.kde 进行核密度估计？	kde 使用核函数平滑离散样本。kde 自 Python 3.13 起随标准库提供。
+R23	在 CPython 3.11 中，内置 zip 是否接受关键字参数 strict=True？	zip 并行遍历多个可迭代对象，将各自对应位置的元素组成元组。zip 的 strict 参数从 Python 3.10 起加入。
+R24	在 CPython 3.12 中，能否用标准库函数 statistics.kde 进行核密度估计？	kde 使用核函数平滑离散样本。带宽较小时，平滑后的结果更能体现原始数据的局部特征。
+R25	在 CPython 3.11 中，tempfile.TemporaryDirectory 是否接受关键字参数 delete=False？	TemporaryDirectory 可以用作上下文管理器。delete 参数从 Python 3.12 起加入。
+R26	在 CPython 3.13 中，标准库是否提供 imghdr.what 来识别文件中的图像格式？	imghdr.what 根据图像数据返回表示图像类型的字符串。imghdr 自 Python 3.13 起移出标准库。
+R27	在 CPython 3.10 中，tempfile.TemporaryDirectory 是否接受关键字参数 delete=False？	TemporaryDirectory 可以用作上下文管理器。delete 参数从 Python 某个版本 起加入。
+R28	在 CPython 3.13 中，能否用标准库函数 statistics.kde 进行核密度估计？	kde 使用核函数平滑离散样本。kde 自 Python 某个版本 起随标准库提供。
+R29	在 CPython 3.12 中，内置 zip 是否接受关键字参数 strict=True？	zip 并行遍历多个可迭代对象，将各自对应位置的元素组成元组。zip 的 strict 参数从 Python 3.10 起加入。
+R30	在 CPython 3.12 中，能否从标准库 itertools 直接导入 batched？	batched 将输入分批组成元组，最后一批可以短于指定长度。batched 自 Python 某个版本 起随标准库提供。
+R31	在 CPython 3.12 中，内置 zip 是否接受关键字参数 strict=True？	zip 并行遍历多个可迭代对象，将各自对应位置的元素组成元组。zip 的 strict 参数从 Python 某个版本 起加入。
+R32	在 CPython 3.12 中，能否从标准库 itertools 直接导入 batched？	batched 将输入分批组成元组，最后一批可以短于指定长度。batched 自 Python 3.12 起随标准库提供。
+R33	在 CPython 3.10 中，tempfile.TemporaryDirectory 是否接受关键字参数 delete=False？	TemporaryDirectory 可以用作上下文管理器。delete 参数从 Python 3.12 起加入。
+R34	在 CPython 3.12 中，distutils 是否属于随解释器提供的标准库？	distutils 用于构建和安装 Python 模块。distutils 自 Python 某个版本 起移出标准库。
+R35	在 CPython 3.12 中，能否用标准库函数 statistics.kde 进行核密度估计？	kde 使用核函数平滑离散样本。kde 自 Python 某个版本 起随标准库提供。
+R36	在 CPython 3.12 中，标准库是否提供 imghdr.what 来识别文件中的图像格式？	imghdr.what 根据图像数据返回表示图像类型的字符串。imghdr 自 Python 3.13 起移出标准库。
