@@ -1,0 +1,6 @@
+编号	题名	首位作者	年份	出处	链接	原文定位
+F01	An Analysis of Fusion Functions for Hybrid Retrieval	Sebastian Bruch	2024	ACM Transactions on Information Systems 42(1): 1–35	https://doi.org/10.1145/3596512	作者公开稿 v2，§5–5.1、表 2–3
+F02	A similarity measure for indefinite rankings	William Webber	2010	ACM Transactions on Information Systems 28(4), Article 20: 1–38	https://doi.org/10.1145/1852102.1852106	作者公开稿，§4.3、§5.1、表 II–V
+F03	Can Generative LLMs Create Query Variants for Test Collections? An Exploratory Study	Marwah Alaofi	2023	ACM SIGIR: 1869–1873	https://doi.org/10.1145/3539618.3591960	作者公开稿 v1，§2.1–2.3、§3.2，表 2、图 4
+F04	Bias and the limits of pooling for large collections	Chris Buckley	2007	Information Retrieval 10(6): 491–508	https://doi.org/10.1007/s10791-007-9032-x	NIST 作者公开稿，§3–5，图 3、表 1
+F05	Query2doc: Query Expansion with Large Language Models	Liang Wang	2023	EMNLP: 9414–9423	https://aclanthology.org/2023.emnlp-main.585/	正式会议全文，§3.2 表 2、Limitations

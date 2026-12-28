@@ -1,0 +1,14 @@
+快照号	采集日UTC	来源地址	字节数	原始字节SHA256	核查位置	直接观察
+S01	2026-12-28	https://raw.githubusercontent.com/django/django/5.2/docs/releases/5.2.txt	17641	ceee3d1d543e8e54b0ce78cda5c7d06a15020fae509e466ee9caa88b4b7773ad	26	5.2 初版列 3.10 至 3.13
+S02	2026-12-28	https://raw.githubusercontent.com/django/django/5.2.8/docs/releases/5.2.txt	17847	91c05ff0bc3564237cd8b4cc38c2b9286b379f858b58b63e3683203a2c498ed7	26	5.2.8 标签中的系列说明新增 3.14 并限定 5.2.8 起
+S03	2026-12-28	https://raw.githubusercontent.com/django/django/5.2.8/docs/releases/5.2.8.txt	1758	f0691ad3f1b5851c9f6bc00b7f6e388a4500e0af55b3e319facf25df6b3600c9	7–9	5.2.8 单版说明明确增加 3.14 兼容
+S04	2026-12-28	https://raw.githubusercontent.com/django/django/5.1/django/contrib/admin/utils.py	21733	77b9b923fe650bd25bace5c235dfcf08779f5a64fe8dce351d2de44eb158dffd	429	5.1 三形参
+S05	2026-12-28	https://raw.githubusercontent.com/django/django/5.2/django/contrib/admin/utils.py	21908	73fb855ac3d07d705f49d3db69aac07ce69b835fe6523a4e073a8897c2ce7510	429	5.2 新增 avoid_link=False
+S06	2026-12-28	https://raw.githubusercontent.com/pandas-dev/pandas/v1.5.3/pandas/core/arrays/base.py	62681	3d11ad9dfb60e1fcda2dbd5428e090627de97ee2cbcd8f9f9888ffa36f9fde32	全文件检索 def _accumulate(	1.5.3 基类没有这个定义
+S07	2026-12-28	https://raw.githubusercontent.com/pandas-dev/pandas/v2.0.0/pandas/core/arrays/base.py	62330	576b740bcbc451a9ac689d605c6b428c711f24188c5157e4bc7fc1ef55661c42	1382–1400	2.0.0 基类列四种累积运算及 skipna
+S08	2026-12-28	https://raw.githubusercontent.com/pandas-dev/pandas/v2.0.2/pandas/core/arrays/masked.py	47147	f7d33585abcee92f2be99dcec1848221000cd6943e31daee81b3dfc131bbde58	1382–1384	掩码数组默认 skipna=True
+S09	2026-12-28	https://raw.githubusercontent.com/pandas-dev/pandas/v2.0.2/pandas/tests/extension/base/accumulate.py	1330	32e57132c8d4b116823d2ed7bded2998eeb0e74f2d1354cf8a0054287507a4fd	33–37	两种 skipna 引用同一 data
+S10	2026-12-28	https://raw.githubusercontent.com/hgrecco/pint-pandas/44f0f9bf7dc8972ede596287f2aea4abc98a6792/pint_pandas/testsuite/test_pandas_extensiontests.py	14970	204befd9df265b3f3f26105bbfae97500a01399e19365ce6fa532efb739047f9	50–63	data 为连续数值，缺失另有夹具
+S11	2026-12-28	https://raw.githubusercontent.com/numpy/numpy/v1.26.4/numpy/__init__.py	17005	22cd1535fa14d74ef6f457cca149ffdc80875f460be313b8f895273f78bc402e	144–145	1.26.4 直接导入 core
+S12	2026-12-28	https://raw.githubusercontent.com/numpy/numpy/v2.0.0/numpy/__init__.py	21817	c09e25b58f6b2f8e2cb3c158168f902d447f8171e5ea6513c0aca41ecbda7c2b	372–374	2.0.0 模块属性访问保留 core 兼容分支
+S13	2026-12-28	https://raw.githubusercontent.com/numpy/numpy/v2.0.0/doc/source/release/2.0.0-notes.rst	65385	a96e49f708306d24d4b48dd44383b76766c6b1880a5b76545f5f2acec10a5059	172	移除 np.float_ 别名并指向 np.float64

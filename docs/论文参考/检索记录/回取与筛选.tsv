@@ -1,0 +1,41 @@
+批次	返回序号	Consensus记录ID	回取题名	处理	说明
+Q1	1	w:fb85905f-cae5-4988-bfc2-0618b9d81dee	SWE-Bench+: Enhanced Coding Benchmark for LLMs	B03	原文依据见对应编号
+Q1	2	w:48009fe7-0c20-4020-8184-d6e6c459129f	SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark	B05	原文依据见对应编号
+Q1	4	w:2da3412b-9441-432c-9f91-b14fae62ae6b	UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench	B04	原文依据见对应编号
+Q1	5	w:5bcaa0cc-bfec-423b-a41e-dd92ae95fd32	Are “Solved Issues” in SWE-bench Really Solved Correctly? An Empirical Study	候选	同行复审线索，本轮未获全文定位
+Q1	10	w:87a5326d-95ce-4c0d-9258-37508056147b	Investigating Test Overfitting on SWE-bench	候选	测试过拟合候选，先核 B05 的双向验证
+Q2	1	w:87192a7f-95d0-4ffc-b442-779396e9139e	PCART: Automated Repair of Python API Parameter Compatibility Issues	B02	原文依据见对应编号
+Q2	2	w:bd71ca89-6084-420c-9c94-73589d8a2666	PCREQ: Automated Inference of Compatible Requirements for Python Third-party Library Upgrades	候选	推断依赖约束，区别于锁定版本后迁移
+Q2	3	w:d2080dc5-2a90-4408-b61e-be7587652029	Client-Specific Upgrade Compatibility Checking via Knowledge-Guided Discovery	候选	客户侧检查候选，留作后续跨语言比较
+Q2	4	w:16b5d58a-5ec0-4360-8d2c-ee0c2e81b151	How Do Python Framework APIs Evolve? An Exploratory Study	候选	框架演化背景，优先使用任务书对应的 B01
+Q2	9	w:e46ef575-cbd0-4908-84cd-4683df5d708d	AexPy: Detecting API Breaking Changes in Python Packages	候选	库侧破坏性变化，与 B01 的分类相邻
+Q3	2	w:0977e78f-ec30-4cc4-b1cb-43360bdadbaa	SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents	B07	原文依据见对应编号
+Q3	3	w:c7c92cbb-646f-4daa-b164-3e62b4ed5cec	SWE-Bench+: Enhanced LLM Coding Benchmark	候选	近似题名，作者序列变化，未与 B03 合并归因
+Q3	6	w:f3ab8e80-506a-419a-a8aa-3226f6d36dad	SWE-bench Goes Live!	B06	原文依据见对应编号
+Q3	9	w:92d71327-5bbf-4d49-b1ae-e723c790b893	LessLeak-Bench: A First Investigation of Data Leakage in LLMs Across 83 Software Engineering Benchmarks	候选	跨基准污染背景，不推断具体题接触
+Q4	1	w:ef08d8dc-3504-43ef-9b01-7a4f6b5e49d9	Confidence intervals for difference in proportions for matched pairs compatible with exact McNemar's or sign tests	B09	原文依据见对应编号
+Q4	3	w:91ffc73a-dd55-4ac0-8b02-6e6903f662bd	The McNemar test for binary matched-pairs data: mid-p and asymptotic are better than exact conditional	B08	原文依据见对应编号
+Q4	7	w:3eeab162-d77d-40ba-9539-101495139e0e	Recommended tests and confidence intervals for paired binomial proportions	候选	统计综述候选，优先读可逐表复核的 B08、B09
+Q5	6	w:48b98532-8a5b-4f68-9450-4f738100bba7	MemConflict: Evaluating Long-Term Memory Systems Under Memory Conflicts	T05	原文依据见对应编号
+Q5	7	w:10a71b6f-c960-4099-8d0d-119fbd86a714	Stale, Misattributed, or Late: Where Personal Memory Fails Before Generation	T06	原文依据见对应编号
+Q5	9	w:6ef1222f-be43-436e-ac1f-d6259d807cc4	From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents	候选	核过作者稿，表4–5有跨任务求和，暂不迁移汇总分
+Q5	14	w:703805e1-6a70-4aca-84ad-a4de4993e256	LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues	候选	与 M05 同系列，后续单独比较任务定义
+Q5	25	w:af70244e-c9d1-42b6-a478-b3dabbf0578a	MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations	候选	操作评估候选，当前聚焦冲突与注入
+Q5	28	w:efbd9e71-d3eb-4b40-b7ce-b01eb9ce1f22	STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?	候选	状态有效性候选，优先采用可定位的 T05、T06
+Q5	30	w:15c3a288-3ce5-4493-9330-ab8c1b714b89	Auditing Long-Term Memory Evaluation: Repeated Judging, Reader Variation, and Negative Controls	候选	评审可靠性候选，后续再核
+Q6	1	w:74e25f46-06bf-4cec-b81e-de0e7c06bde4	TimelyRAG: Semantic-Temporal Hybrid Retrieval for Time-Critical Question Answering in Overlapping-Evolving Documents	T04	原文依据见对应编号
+Q6	2	w:8fb55b7e-be13-4a1b-9753-aeb68ded4bfb	A Question Answering Dataset for Temporal-Sensitive Retrieval-Augmented Generation	T02	原文依据见对应编号
+Q6	4	w:0b8b1681-db42-47df-9873-9fb31391cc12	VersionRAG: Version-Aware Retrieval-Augmented Generation for Evolving Documents	T03	原文依据见对应编号
+Q6	5	w:4bf45359-460b-45eb-bce2-939b7292bd78	StreamingQA: A Benchmark for Adaptation to New Knowledge over Time in Question Answering Models	T01	原文依据见对应编号
+Q6	8	w:9d6db10f-30a5-4d3d-9812-53583ad7de37	Time Present and Time Past: Benchmarking Large Language Models on Temporally Evolving Document Understanding	候选	时间文档候选，优先保留直接含软件版本的 T03
+Q7	1	w:39098d80-5206-4879-99dd-5c5f4969cd22	On the Volatility of Commercial Search Engines and its Impact on Information Retrieval Research	候选	未取得可核全文，仅留检索线索
+Q7	2	w:922ae5d8-0a96-4400-ae27-a040c8393879	Replicability Measures for Longitudinal Information Retrieval Evaluation	V01	定位见对应编号
+Q7	4	w:a74b7f11-d03a-4d93-affa-d2aebfb390b4	An Analysis of Time-Instability in Web Search Results	候选	时间波动近题，未取得可核全文
+Q7	10	w:68565f9b-99c7-46d1-8edc-fe7c396b8a97	Evaluating Temporal Persistence Using Replicability Measures	候选	同作者此前 LongEval 工作，另选跨期复现研究
+Q8	1	w:1ad9a643-b875-4098-8d45-eb5b0c31a444	Inter-Coder Agreement for Computational Linguistics	V02	定位见对应编号
+Q8	3	w:024b15b0-746c-4249-92bb-e475cba97510	Counting on Consensus: Selecting the Right Inter-Annotator Agreement Metric for NLP Annotation and Evaluation	候选	一致性指标选择候选，本轮选择可复核的期刊方法与调查
+Q8	5	w:c4f7516c-707a-41cb-b55f-2d509d610f21	Analyzing Dataset Annotation Quality Management in the Wild	V03	定位见对应编号
+Q9	1	w:e3c41235-00ee-4a3a-adec-d5bdf56e2a3e	AI Agents That Matter	V04	定位见对应编号
+Q9	2	w:34e3211d-3d3c-4fcc-815c-f8dd0c4de5a8	Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation	V05	定位见对应编号
+Q9	4	w:c27f3292-1518-4d10-be9f-66112696deac	Efficient Benchmarking of AI Agents	V06	定位见对应编号
+Q9	6	w:256fa5e3-10b8-45e3-926a-fcfddd301bac	Towards a Science of AI Agent Reliability	V07	定位见对应编号

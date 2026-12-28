@@ -1,0 +1,8 @@
+编号	题名	首位作者	年份	出处	链接	原文定位
+V01	Replicability Measures for Longitudinal Information Retrieval Evaluation	Jüri Keller	2024	arXiv v1	https://arxiv.org/abs/2409.05417v1	核心查询集、图2、表1
+V02	Survey Article: Inter-Coder Agreement for Computational Linguistics	Ron Artstein	2008	Computational Linguistics 34(4), 555–596	https://aclanthology.org/J08-4004/	§2.3、§3.1–3.2
+V03	Analyzing Dataset Annotation Quality Management in the Wild	Jan-Christoph Klie	2024	Computational Linguistics 50(3), 817–866	https://aclanthology.org/2024.cl-3.1/	§5.7、§5.9、§6、§8
+V04	AI Agents That Matter	Sayash Kapoor	2024	arXiv v1	https://arxiv.org/abs/2407.01502v1	表1、附录表A6、HumanEval与HotPotQA分析
+V05	Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation	Sayash Kapoor	2025	arXiv v1	https://arxiv.org/abs/2510.11977v1	表2–3、图2及成本讨论
+V06	Efficient Benchmarking of AI Agents	Franck Ndzomga	2026	arXiv v1	https://arxiv.org/abs/2603.23749v1	表1–3、LOSO协议
+V07	Towards a Science of AI Agent Reliability	Stephan Rabanser	2026	arXiv v3	https://arxiv.org/abs/2602.16666v3	表1–2、§3.5、§4.1
