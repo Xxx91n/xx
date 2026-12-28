@@ -1,0 +1,1216 @@
+TY  - JOUR
+ID  - B01
+TI  - 基于静态分析的Python第三方库API兼容性问题检测方法
+AU  - 沈, 阚
+AU  - 黄, 凯锋
+AU  - 陈, 碧欢
+AU  - 彭, 鑫
+PY  - 2025
+JO  - 软件学报
+VL  - 36
+IS  - 4
+DO  - 10.13328/j.cnki.jos.007224
+SP  - 1435
+EP  - 1460
+UR  - https://www.jos.org.cn/html/2025/4/7224.htm
+KW  - B01
+N1  - B01 · 软件学报 36(4), 1435–1460 · 表4、§4.2、表8–9、例13–14
+ER  -
+
+TY  - JOUR
+ID  - B02
+TI  - PCART: Automated Repair of Python API Parameter Compatibility Issues
+AU  - Zhang, Shuai
+AU  - Xiao, Guanping
+AU  - Wang, Jun
+AU  - Lei, Huashan
+AU  - He, Gangqiang
+AU  - Liu, Yepang
+AU  - Zheng, Zheng
+PY  - 2026
+JO  - IEEE Transactions on Software Engineering
+VL  - 52
+IS  - 3
+DO  - 10.1109/tse.2025.3646150
+SP  - 723
+EP  - 753
+UR  - https://doi.org/10.1109/TSE.2025.3646150
+KW  - B02
+N1  - B02 · IEEE Transactions on Software Engineering 52, 723–753 · arXiv:2406.03839v6 式6、表X、表XII
+ER  -
+
+TY  - UNPB
+ID  - B03
+TI  - SWE-Bench+: Enhanced Coding Benchmark for LLMs
+AU  - Aleithan, Reem
+AU  - Xue, Haoran
+AU  - Mohajer, Mohammad Mahdi
+AU  - Nnorom, Elijah
+AU  - Uddin, Gias
+AU  - Wang, Song
+PY  - 2024
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2410.06992v2
+KW  - B03
+N1  - B03 · arXiv v2 · 表1–2
+ER  -
+
+TY  - CPAPER
+ID  - B04
+TI  - UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench
+AU  - Yu, Boxi
+AU  - Zhu, Yuxuan
+AU  - He, Pinjia
+AU  - Kang, Daniel
+PY  - 2025
+T2  - Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+DO  - 10.18653/v1/2025.acl-long.189
+SP  - 3762
+EP  - 3774
+UR  - https://aclanthology.org/2025.acl-long.189/
+KW  - B04
+N1  - B04 · ACL · §4.1–4.3、附录榜单表1–2
+ER  -
+
+TY  - UNPB
+ID  - B05
+TI  - SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark
+AU  - Yu, Boxi
+AU  - Cao, Yang
+AU  - Zhang, Yuzhong
+AU  - Lin, Liting
+AU  - Xu, Junjielong
+AU  - Zhong, Zhiqing
+AU  - Xu, Qinghua
+AU  - Wang, Guancheng
+AU  - Cao, Jialun
+AU  - Cheung, Shing-Chi
+AU  - He, Pinjia
+AU  - Briand, Lionel
+PY  - 2026
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2603.00520v1
+KW  - B05
+N1  - B05 · arXiv v1 · 表2、§4.4.1、附录A.11.1
+ER  -
+
+TY  - UNPB
+ID  - B06
+TI  - SWE-bench Goes Live!
+AU  - Zhang, Linghao
+AU  - He, Shilin
+AU  - Zhang, Chaoyun
+AU  - Kang, Yu
+AU  - Li, Bowen
+AU  - Xie, Chengxing
+AU  - Wang, Junhao
+AU  - Wang, Maoquan
+AU  - Huang, Yufan
+AU  - Fu, Shengyu
+AU  - Nallipogu, Elsie
+AU  - Lin, Qingwei
+AU  - Dang, Yingnong
+AU  - Rajmohan, Saravan
+AU  - Zhang, Dongmei
+PY  - 2025
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2505.23419v2
+KW  - B06
+N1  - B06 · arXiv v2 · §3.2–3.4、表2–4
+ER  -
+
+TY  - CPAPER
+ID  - B07
+TI  - SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents
+AU  - Badertdinov, Ibragim
+AU  - Golubev, Alexander
+AU  - Nekrashevich, Maksim
+AU  - Shevtsov, Anton
+AU  - Karasik, Simon
+AU  - Andriushchenko, Andrei
+AU  - Trofimova, Maria
+AU  - Litvintseva, Daria
+AU  - Yangel, Boris
+PY  - 2025
+T2  - NeurIPS Datasets and Benchmarks
+UR  - https://arxiv.org/abs/2505.20411v2
+KW  - B07
+N1  - B07 · NeurIPS Datasets and Benchmarks · §3.2–3.3、表1–2、附录F
+ER  -
+
+TY  - JOUR
+ID  - B08
+TI  - The McNemar test for binary matched-pairs data: mid-p and asymptotic are better than exact conditional
+AU  - Fagerland, Morten W
+AU  - Lydersen, Stian
+AU  - Laake, Petter
+PY  - 2013
+JO  - BMC Medical Research Methodology
+VL  - 13
+IS  - 1
+DO  - 10.1186/1471-2288-13-91
+SP  - 91
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC3716987/
+KW  - B08
+N1  - B08 · BMC Medical Research Methodology 13, 91 · Methods、表3–4、Results
+ER  -
+
+TY  - JOUR
+ID  - B09
+TI  - Confidence Intervals for Difference in Proportions for Matched Pairs Compatible with Exact McNemar’s or Sign Tests
+AU  - Fay, Michael P.
+AU  - Lumbard, Keith
+PY  - 2021
+JO  - Statistics in Medicine
+VL  - 40
+IS  - 5
+DO  - 10.1002/sim.8829
+SP  - 1147
+EP  - 1159
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC9447366/
+KW  - B09
+N1  - B09 · Statistics in Medicine 40(5), 1147–1159 · §2–5、Discussion、doi:10.1002/sim.8829
+ER  -
+
+TY  - CPAPER
+ID  - C01
+TI  - Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection
+AU  - Asai, Akari
+AU  - Wu, Zeqiu
+AU  - Wang, Yizhong
+AU  - Sil, Avi
+AU  - Hajishirzi, Hannaneh
+PY  - 2024
+T2  - ICLR
+UR  - https://iclr.cc/virtual/2024/poster/18095
+KW  - C01
+N1  - C01 · ICLR · 公开作者稿 arXiv:2310.11511v1 §3、表1、§4.1–4.3、表2
+ER  -
+
+TY  - CPAPER
+ID  - C02
+TI  - Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity
+AU  - Jeong, Soyeong
+AU  - Baek, Jinheon
+AU  - Cho, Sukmin
+AU  - Hwang, Sung Ju
+AU  - Park, Jong
+PY  - 2024
+T2  - Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)
+DO  - 10.18653/v1/2024.naacl-long.389
+SP  - 7036
+EP  - 7050
+UR  - https://aclanthology.org/2024.naacl-long.389/
+KW  - C02
+N1  - C02 · NAACL 2024 (Vol. 1), 7036–7050 · §3.2、§4.1–4.4、表1–3（7040–7043页）
+ER  -
+
+TY  - CPAPER
+ID  - C03
+TI  - Attribute or Abstain: Large Language Models as Long Document Assistants
+AU  - Buchmann, Jan
+AU  - Liu, Xiao
+AU  - Gurevych, Iryna
+PY  - 2024
+T2  - Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing
+DO  - 10.18653/v1/2024.emnlp-main.463
+SP  - 8113
+EP  - 8140
+UR  - https://aclanthology.org/2024.emnlp-main.463/
+KW  - C03
+N1  - C03 · EMNLP 2024, 8113–8140 · §4.2、§5.3、表1、4、图4（8116、8119–8121页）、附录B
+ER  -
+
+TY  - CPAPER
+ID  - C04
+TI  - When to Speak, When to Abstain: Contrastive Decoding with Abstention
+AU  - Kim, Hyuhng Joon
+AU  - Kim, Youna
+AU  - Lee, Sang-goo
+AU  - Kim, Taeuk
+PY  - 2025
+T2  - Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+DO  - 10.18653/v1/2025.acl-long.479
+SP  - 9710
+EP  - 9730
+UR  - https://aclanthology.org/2025.acl-long.479/
+KW  - C04
+N1  - C04 · ACL 2025 (Vol. 1), 9710–9730 · §3–5、图4、表1、附录表4（9712–9715、9724页）
+ER  -
+
+TY  - CPAPER
+ID  - C05
+TI  - Benchmarking Large Language Models in Retrieval-Augmented Generation
+AU  - Chen, Jiawei
+AU  - Lin, Hongyu
+AU  - Han, Xianpei
+AU  - Sun, Le
+PY  - 2024
+T2  - Proceedings of the AAAI Conference on Artificial Intelligence
+VL  - 38
+IS  - 16
+DO  - 10.1609/aaai.v38i16.29728
+SP  - 17754
+EP  - 17762
+UR  - https://doi.org/10.1609/aaai.v38i16.29728
+KW  - C05
+N1  - C05 · AAAI 38(16), 17754–17762 · Data Construction、Evaluation Metrics、表1、3、7（17757–17760页）
+ER  -
+
+TY  - CPAPER
+ID  - C06
+TI  - ClashEval: Quantifying the tug-of-war between an LLM’s internal prior and external evidence
+AU  - Wu, Kevin
+AU  - Wu, Eric
+AU  - Zou, James
+PY  - 2024
+T2  - Advances in Neural Information Processing Systems
+VL  - 37
+DO  - 10.52202/079017-1053
+SP  - 33402
+EP  - 33422
+UR  - https://proceedings.neurips.cc/paper_files/paper/2024/hash/3aa291abc426d7a29fb08418c1244177-Abstract-Datasets_and_Benchmarks_Track.html
+KW  - C06
+N1  - C06 · NeurIPS 37, Datasets and Benchmarks · §3.1–3.3、表1–2、§4.2、附录表4
+ER  -
+
+TY  - CPAPER
+ID  - C07
+TI  - Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models
+AU  - Wang, Fei
+AU  - Wan, Xingchen
+AU  - Sun, Ruoxi
+AU  - Chen, Jiefeng
+AU  - Arik, Sercan O
+PY  - 2025
+T2  - Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+DO  - 10.18653/v1/2025.acl-long.1476
+SP  - 30553
+EP  - 30571
+UR  - https://aclanthology.org/2025.acl-long.1476/
+KW  - C07
+N1  - C07 · ACL 2025 (Vol. 1), 30553–30571 · §3–5、表1、图6（30555–30559页）、附录B及表5（30569–30570页）
+ER  -
+
+TY  - CPAPER
+ID  - C08
+TI  - Correctness is not Faithfulness in Retrieval Augmented Generation Attributions
+AU  - Wallat, Jonas
+AU  - Heuss, Maria
+AU  - Rijke, Maarten de
+AU  - Anand, Avishek
+PY  - 2025
+T2  - Proceedings of the 2025 International ACM SIGIR Conference on Innovative Concepts and Theories in Information Retrieval (ICTIR)
+DO  - 10.1145/3731120.3744592
+SP  - 22
+EP  - 32
+UR  - https://doi.org/10.1145/3731120.3744592
+KW  - C08
+N1  - C08 · ACM SIGIR ICTIR, 22–32 · 作者稿 arXiv:2412.18004v1 §4–6、表1、图3（11页）
+ER  -
+
+TY  - JOUR
+ID  - D01
+TI  - AgentBound: Securing Execution Boundaries of AI Agents
+AU  - Bühler, Christoph
+AU  - Biagiola, Matteo
+AU  - Di Grazia, Luca
+AU  - Salvaneschi, Guido
+PY  - 2026
+JO  - Proceedings of the ACM on Software Engineering
+VL  - 3
+IS  - FSE
+DO  - 10.1145/3808103
+SP  - 2141
+EP  - 2164
+UR  - https://doi.org/10.1145/3808103
+KW  - D01
+N1  - D01 · Proceedings of the ACM on Software Engineering 3(FSE), 2141–2164, FSE096 · arXiv:2510.21236v3 §3、§4.1.1–4.1.4 图3、§4.2 图5–6、§4.3 图7、§5
+ER  -
+
+TY  - CPAPER
+ID  - D02
+TI  - Why Do Multi-Agent LLM Systems Fail?
+AU  - Cemri, Mert
+AU  - Pan, Melissa Z
+AU  - Yang, Shuyi
+AU  - Agrawal, Lakshya A
+AU  - Chopra, Bhavya
+AU  - Tiwari, Rishabh
+AU  - Keutzer, Kurt
+AU  - Parameswaran, Aditya
+AU  - Klein, Dan
+AU  - Ramchandran, Kannan
+AU  - Zaharia, Matei A
+AU  - Gonzalez, Joseph
+AU  - Stoica, Ion
+PY  - 2025
+T2  - NeurIPS 2025 Datasets & Benchmarks
+UR  - https://neurips.cc/virtual/2025/poster/121528
+KW  - D02
+N1  - D02 · NeurIPS 2025 Datasets & Benchmarks · arXiv:2503.13657v3 §3 表1–2、§4 图1、图3、§5 图4、附录H
+ER  -
+
+TY  - UNPB
+ID  - D03
+TI  - Towards a Science of Scaling Agent Systems
+AU  - Kim, Yubin
+AU  - Gu, Ken
+AU  - Park, Chanwoo
+AU  - Park, Chunjong
+AU  - Schmidgall, Samuel
+AU  - Heydari, A. Ali
+AU  - Yan, Yao
+AU  - Zhang, Zhihan
+AU  - Zhuang, Yuchen
+AU  - Liu, Yun
+AU  - Malhotra, Mark
+AU  - Liang, Paul Pu
+AU  - Park, Hae Won
+AU  - Yang, Yuzhe
+AU  - Xu, Xuhai
+AU  - Du, Yilun
+AU  - Patel, Shwetak
+AU  - Althoff, Tim
+AU  - McDuff, Daniel
+AU  - Liu, Xin
+PY  - 2026
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2512.08296v3
+KW  - D03
+N1  - D03 · arXiv:2512.08296v3（首次提交 2025） · §3 表1–2、§4 图2与表5、§4.5 表14–15、§5
+ER  -
+
+TY  - JOUR
+ID  - D04
+TI  - Demystifying LLM-Based Software Engineering Agents
+AU  - Xia, Chunqiu Steven
+AU  - Deng, Yinlin
+AU  - Dunn, Soren
+AU  - Zhang, Lingming
+PY  - 2025
+JO  - Proceedings of the ACM on Software Engineering
+VL  - 2
+IS  - FSE
+DO  - 10.1145/3715754
+SP  - 801
+EP  - 824
+UR  - https://doi.org/10.1145/3715754
+KW  - D04
+N1  - D04 · Proceedings of the ACM on Software Engineering 2(FSE), 801–824 · arXiv:2407.01489v2 §5 表1、表4、§6.2 图9、§6.3 表6、§7
+ER  -
+
+TY  - CPAPER
+ID  - D05
+TI  - ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities
+AU  - Lu, Jiarui
+AU  - Holleis, Thomas
+AU  - Zhang, Yizhe
+AU  - Aumayer, Bernhard
+AU  - Nan, Feng
+AU  - Bai, Haoping
+AU  - Ma, Shuang
+AU  - Ma, Shen
+AU  - Li, Mengyu
+AU  - Yin, Guoli
+AU  - Wang, Zirui
+AU  - Pang, Ruoming
+PY  - 2025
+T2  - Findings of the Association for Computational Linguistics: NAACL 2025
+DO  - 10.18653/v1/2025.findings-naacl.65
+SP  - 1160
+EP  - 1183
+UR  - https://aclanthology.org/2025.findings-naacl.65/
+KW  - D05
+N1  - D05 · Findings of the Association for Computational Linguistics: NAACL 2025, 1160–1183 · §2.3、§3 表4、§4 表5、§7、附录A.7、图17
+ER  -
+
+TY  - UNPB
+ID  - D06
+TI  - τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
+AU  - Yao, Shunyu
+AU  - Shinn, Noah
+AU  - Razavi, Pedram
+AU  - Narasimhan, Karthik
+PY  - 2024
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2406.12045v1
+KW  - D06
+N1  - D06 · arXiv:2406.12045v1 · §3 奖励与 pass^k、§5.1 表2与图4、§5.2 图5
+ER  -
+
+TY  - CPAPER
+ID  - D07
+TI  - AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents
+AU  - Wang, Haoyu
+AU  - Poskitt, Christopher M.
+AU  - Sun, Jun
+PY  - 2026
+T2  - Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering
+DO  - 10.1145/3744916.3764546
+SP  - 2938
+EP  - 2950
+UR  - https://doi.org/10.1145/3744916.3764546
+KW  - D07
+N1  - D07 · ICSE 2026, 2938–2950 · arXiv:2503.18666v3 §3–4、§5 表4、§5.5、§6.3
+ER  -
+
+TY  - UNPB
+ID  - E01
+TI  - BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?
+AU  - Chen, Guoxin
+AU  - Meng, Fanzhe
+AU  - Zhao, Jiale
+AU  - Li, Minghao
+AU  - Cheng, Daixuan
+AU  - Song, Huatong
+AU  - Chen, Jie
+AU  - Lin, Yuzhi
+AU  - Chen, Hui
+AU  - Zhao, Xin
+AU  - Song, Ruihua
+AU  - Liu, Chang
+AU  - Chen, Cheng
+AU  - Jia, Kai
+AU  - Wen, Ji-Rong
+PY  - 2026
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2603.03194v2
+KW  - E01
+N1  - E01 · arXiv · §3、§5.3 图4、表3
+ER  -
+
+TY  - CPAPER
+ID  - E02
+TI  - SWE-bench: Can Language Models Resolve Real-World GitHub Issues?
+AU  - Jimenez, Carlos E.
+AU  - Yang, John
+AU  - Wettig, Alexander
+AU  - Yao, Shunyu
+AU  - Pei, Kexin
+AU  - Press, Ofir
+AU  - Narasimhan, Karthik
+PY  - 2024
+T2  - ICLR
+UR  - https://arxiv.org/abs/2310.06770v3
+KW  - E02
+N1  - E02 · ICLR · 图1、附录A.4
+ER  -
+
+TY  - CPAPER
+ID  - E03
+TI  - SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering
+AU  - Yang, John
+AU  - Jimenez, Carlos E.
+AU  - Wettig, Alexander
+AU  - Lieret, Kilian
+AU  - Yao, Shunyu
+AU  - Narasimhan, Karthik
+AU  - Press, Ofir
+PY  - 2024
+T2  - NeurIPS
+UR  - https://arxiv.org/abs/2405.15793v3
+KW  - E03
+N1  - E03 · NeurIPS · 表3、图5
+ER  -
+
+TY  - UNPB
+ID  - E04
+TI  - CodeUpdateArena: Benchmarking Knowledge Editing on API Updates
+AU  - Liu, Zeyu Leo
+AU  - Pandit, Shrey
+AU  - Ye, Xi
+AU  - Choi, Eunsol
+AU  - Durrett, Greg
+PY  - 2025
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2407.06249v3
+KW  - E04
+N1  - E04 · arXiv v3 · §3、表1、表4
+ER  -
+
+TY  - CPAPER
+ID  - E05
+TI  - LibEvolutionEval: A Benchmark and Study for Version-Specific Code Generation
+AU  - Kuhar, Sachit
+AU  - Ahmad, Wasi Uddin
+AU  - Wang, Zijian
+AU  - Jain, Nihal
+AU  - Qian, Haifeng
+AU  - Ray, Baishakhi
+AU  - Ramanathan, Murali Krishna
+AU  - Ma, Xiaofei
+AU  - Deoras, Anoop
+PY  - 2025
+T2  - Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)
+DO  - 10.18653/v1/2025.naacl-long.348
+SP  - 6826
+EP  - 6840
+UR  - https://aclanthology.org/2025.naacl-long.348/
+KW  - E05
+N1  - E05 · NAACL · 预印本2412.04478v1 表1、3、4
+ER  -
+
+TY  - UNPB
+ID  - E06
+TI  - GitChameleon 2.0: Evaluating AI Code Generation Against Python Library Version Incompatibilities
+AU  - Misra, Diganta
+AU  - Islah, Nizar
+AU  - May, Victor
+AU  - Rauby, Brice
+AU  - Wang, Zihan
+AU  - Gehring, Justine
+AU  - Orvieto, Antonio
+AU  - Chaudhary, Muawiz
+AU  - Muller, Eilif B.
+AU  - Rish, Irina
+AU  - Kahou, Samira Ebrahimi
+AU  - Caccia, Massimo
+PY  - 2025
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2507.12367v2
+KW  - E06
+N1  - E06 · arXiv v2 · 第3页、表1、4
+ER  -
+
+TY  - UNPB
+ID  - E07
+TI  - VersiCode: Towards Version-controllable Code Generation
+AU  - Wu, Tongtong
+AU  - Wu, Weigang
+AU  - Wang, Xingyu
+AU  - Xu, Kang
+AU  - Ma, Suyu
+AU  - Jiang, Bo
+AU  - Yang, Ping
+AU  - Xing, Zhenchang
+AU  - Li, Yuan-Fang
+AU  - Haffari, Gholamreza
+PY  - 2024
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2406.07411v2
+KW  - E07
+N1  - E07 · arXiv · §2 图2、§3–4
+ER  -
+
+TY  - CPAPER
+ID  - E08
+TI  - AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents
+AU  - Debenedetti, Edoardo
+AU  - Zhang, Jie
+AU  - Balunović, Mislav
+AU  - Beurer-Kellner, Luca
+AU  - Fischer, Marc
+AU  - Tramèr, Florian
+PY  - 2024
+T2  - NeurIPS Datasets and Benchmarks
+UR  - https://arxiv.org/abs/2406.13352v3
+KW  - E08
+N1  - E08 · NeurIPS Datasets and Benchmarks · 图1、6、9
+ER  -
+
+TY  - JOUR
+ID  - F01
+TI  - An Analysis of Fusion Functions for Hybrid Retrieval
+AU  - Bruch, Sebastian
+AU  - Gai, Siyu
+AU  - Ingber, Amir
+PY  - 2024
+JO  - ACM Transactions on Information Systems
+VL  - 42
+IS  - 1
+DO  - 10.1145/3596512
+SP  - 1
+EP  - 35
+UR  - https://doi.org/10.1145/3596512
+KW  - F01
+N1  - F01 · ACM Transactions on Information Systems 42(1): 1–35 · 作者公开稿 v2，§5–5.1、表 2–3
+ER  -
+
+TY  - JOUR
+ID  - F02
+TI  - A similarity measure for indefinite rankings
+AU  - Webber, William
+AU  - Moffat, Alistair
+AU  - Zobel, Justin
+PY  - 2010
+JO  - ACM Transactions on Information Systems
+VL  - 28
+IS  - 4
+DO  - 10.1145/1852102.1852106
+SP  - 1
+EP  - 38
+UR  - https://doi.org/10.1145/1852102.1852106
+KW  - F02
+N1  - F02 · ACM Transactions on Information Systems 28(4), Article 20: 1–38 · 作者公开稿，§4.3、§5.1、表 II–V
+ER  -
+
+TY  - CPAPER
+ID  - F03
+TI  - Can Generative LLMs Create Query Variants for Test Collections? An Exploratory Study
+AU  - Alaofi, Marwah
+AU  - Gallagher, Luke
+AU  - Sanderson, Mark
+AU  - Scholer, Falk
+AU  - Thomas, Paul
+PY  - 2023
+T2  - Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval
+DO  - 10.1145/3539618.3591960
+SP  - 1869
+EP  - 1873
+UR  - https://doi.org/10.1145/3539618.3591960
+KW  - F03
+N1  - F03 · ACM SIGIR: 1869–1873 · 作者公开稿 v1，§2.1–2.3、§3.2，表 2、图 4
+ER  -
+
+TY  - JOUR
+ID  - F04
+TI  - Bias and the limits of pooling for large collections
+AU  - Buckley, Chris
+AU  - Dimmick, Darrin
+AU  - Soboroff, Ian
+AU  - Voorhees, Ellen
+PY  - 2007
+JO  - Information Retrieval
+VL  - 10
+IS  - 6
+DO  - 10.1007/s10791-007-9032-x
+SP  - 491
+EP  - 508
+UR  - https://doi.org/10.1007/s10791-007-9032-x
+KW  - F04
+N1  - F04 · Information Retrieval 10(6): 491–508 · NIST 作者公开稿，§3–5，图 3、表 1
+ER  -
+
+TY  - CPAPER
+ID  - F05
+TI  - Query2doc: Query Expansion with Large Language Models
+AU  - Wang, Liang
+AU  - Yang, Nan
+AU  - Wei, Furu
+PY  - 2023
+T2  - Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing
+DO  - 10.18653/v1/2023.emnlp-main.585
+SP  - 9414
+EP  - 9423
+UR  - https://aclanthology.org/2023.emnlp-main.585/
+KW  - F05
+N1  - F05 · EMNLP: 9414–9423 · 正式会议全文，§3.2 表 2、Limitations
+ER  -
+
+TY  - JOUR
+ID  - M01
+TI  - A Survey on the Memory Mechanism of Large Language Model-based Agents
+AU  - Zhang, Zeyu
+AU  - Dai, Quanyu
+AU  - Bo, Xiaohe
+AU  - Ma, Chen
+AU  - Li, Rui
+AU  - Chen, Xu
+AU  - Zhu, Jieming
+AU  - Dong, Zhenhua
+AU  - Wen, Ji-Rong
+PY  - 2025
+JO  - ACM Transactions on Information Systems
+VL  - 43
+IS  - 6
+DO  - 10.1145/3748302
+SP  - 1
+EP  - 47
+UR  - https://doi.org/10.1145/3748302
+KW  - M01
+N1  - M01 · ACM Transactions on Information Systems 43(6), 1–47 · arXiv:2404.13501v1 第18–23、27–28页，§5.3.1–5.3.3、表3、§6、图5、§8.2
+ER  -
+
+TY  - UNPB
+ID  - M02
+TI  - MemGPT: Towards LLMs as Operating Systems
+AU  - Packer, Charles
+AU  - Wooders, Sarah
+AU  - Lin, Kevin
+AU  - Fang, Vivian
+AU  - Patil, Shishir G.
+AU  - Stoica, Ion
+AU  - Gonzalez, Joseph E.
+PY  - 2023
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2310.08560
+KW  - M02
+N1  - M02 · arXiv:2310.08560（精读 2024 年 v2） · arXiv:2310.08560v2 第2–6页，§2.1–2.4、图3、§3.1.1、表2、§3.2.1
+ER  -
+
+TY  - CPAPER
+ID  - M03
+TI  - Evaluating Very Long-Term Conversational Memory of LLM Agents
+AU  - Maharana, Adyasha
+AU  - Lee, Dong-Ho
+AU  - Tulyakov, Sergey
+AU  - Bansal, Mohit
+AU  - Barbieri, Francesco
+AU  - Fang, Yuwei
+PY  - 2024
+T2  - Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+DO  - 10.18653/v1/2024.acl-long.747
+SP  - 13851
+EP  - 13870
+UR  - https://aclanthology.org/2024.acl-long.747/
+KW  - M03
+N1  - M03 · ACL 2024 (Volume 1: Long Papers), 13851–13870 · 第13853–13857页，§3–5、§6.1、表2–3
+ER  -
+
+TY  - JOUR
+ID  - M04
+TI  - Lost in the Middle: How Language Models Use Long Contexts
+AU  - Liu, Nelson F.
+AU  - Lin, Kevin
+AU  - Hewitt, John
+AU  - Paranjape, Ashwin
+AU  - Bevilacqua, Michele
+AU  - Petroni, Fabio
+AU  - Liang, Percy
+PY  - 2024
+JO  - Transactions of the Association for Computational Linguistics
+VL  - 12
+DO  - 10.1162/tacl_a_00638
+SP  - 157
+EP  - 173
+UR  - https://aclanthology.org/2024.tacl-1.9/
+KW  - M04
+N1  - M04 · Transactions of the Association for Computational Linguistics 12, 157–173 · 第159–164、166页，§2–3、图3–8、§5、图11
+ER  -
+
+TY  - CPAPER
+ID  - M05
+TI  - LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory
+AU  - Wu, Di
+AU  - Wang, Hongwei
+AU  - Yu, Wenhao
+AU  - Zhang, Yuwei
+AU  - Chang, Kai-Wei
+AU  - Yu, Dong
+PY  - 2025
+T2  - ICLR 2025
+UR  - https://arxiv.org/abs/2410.10813
+KW  - M05
+N1  - M05 · ICLR 2025 · arXiv:2410.10813v2 第3–10页，§3.1–3.3、图1–3、§4.1、§5.2、图5、§5.4、表4
+ER  -
+
+TY  - CPAPER
+ID  - M06
+TI  - FreshLLMs: Refreshing Large Language Models with Search Engine Augmentation
+AU  - Vu, Tu
+AU  - Iyyer, Mohit
+AU  - Wang, Xuezhi
+AU  - Constant, Noah
+AU  - Wei, Jerry
+AU  - Wei, Jason
+AU  - Tar, Chris
+AU  - Sung, Yun-Hsuan
+AU  - Zhou, Denny
+AU  - Le, Quoc
+AU  - Luong, Thang
+PY  - 2024
+T2  - Findings of the Association for Computational Linguistics: ACL 2024
+DO  - 10.18653/v1/2024.findings-acl.813
+SP  - 13697
+EP  - 13720
+UR  - https://aclanthology.org/2024.findings-acl.813/
+KW  - M06
+N1  - M06 · Findings of the Association for Computational Linguistics: ACL 2024, 13697–13720 · 第13697–13703页，图1、§2–2.1、§4.1–4.3、表1
+ER  -
+
+TY  - CPAPER
+ID  - M07
+TI  - MemoryBank: Enhancing Large Language Models with Long-Term Memory
+AU  - Zhong, Wanjun
+AU  - Guo, Lianghong
+AU  - Gao, Qiqi
+AU  - Ye, He
+AU  - Wang, Yanlin
+PY  - 2024
+T2  - Proceedings of the AAAI Conference on Artificial Intelligence
+VL  - 38
+IS  - 17
+DO  - 10.1609/aaai.v38i17.29946
+SP  - 19724
+EP  - 19731
+UR  - https://doi.org/10.1609/aaai.v38i17.29946
+KW  - M07
+N1  - M07 · Proceedings of the AAAI Conference on Artificial Intelligence 38(17), 19724–19731 · 第19726、19728–19730页，Memory Updating Mechanism、Quantitative Analysis、表2
+ER  -
+
+TY  - JOUR
+ID  - R01
+TI  - Synthesizing scientific literature with retrieval-augmented language models
+AU  - Asai, Akari
+AU  - He, Jacqueline
+AU  - Shao, Rulin
+AU  - Shi, Weijia
+AU  - Singh, Amanpreet
+AU  - Chang, Joseph Chee
+AU  - Lo, Kyle
+AU  - Soldaini, Luca
+AU  - Feldman, Sergey
+AU  - D’Arcy, Mike
+AU  - Wadden, David
+AU  - Latzke, Matt
+AU  - Sparks, Jenna
+AU  - Hwang, Jena D.
+AU  - Kishore, Varsha
+AU  - Tian, Minyang
+AU  - Ji, Pan
+AU  - Liu, Shengyan
+AU  - Tong, Hao
+AU  - Wu, Bohao
+AU  - Xiong, Yanyu
+AU  - Zettlemoyer, Luke
+AU  - Neubig, Graham
+AU  - Weld, Daniel S.
+AU  - Downey, Doug
+AU  - Yih, Wen-tau
+AU  - Koh, Pang Wei
+AU  - Hajishirzi, Hannaneh
+PY  - 2026
+JO  - Nature
+VL  - 650
+IS  - 8103
+DO  - 10.1038/s41586-025-10072-4
+SP  - 857
+EP  - 863
+UR  - https://doi.org/10.1038/s41586-025-10072-4
+KW  - R01
+N1  - R01 · Nature 650(8103): 857–863 · Methods · OpenScholar retrieval pipeline / Inference: self-reflective iterative RAG；Extended Data Fig. 1；Ablations of inference components / Ablations of retrieval；Extended Data Table 2；Limitations
+ER  -
+
+TY  - CPAPER
+ID  - R02
+TI  - Reciprocal rank fusion outperforms Condorcet and individual rank learning methods
+AU  - Cormack, Gordon V.
+AU  - Clarke, Charles L A
+AU  - Buettcher, Stefan
+PY  - 2009
+T2  - Proceedings of the 32nd international ACM SIGIR conference on Research and development in information retrieval
+DO  - 10.1145/1571941.1572114
+SP  - 758
+EP  - 759
+UR  - https://doi.org/10.1145/1571941.1572114
+KW  - R02
+N1  - R02 · ACM SIGIR: 758–759 · §1 Reciprocal Rank Fusion；表 1–3；§2 Discussion
+ER  -
+
+TY  - CPAPER
+ID  - R03
+TI  - Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions
+AU  - Trivedi, Harsh
+AU  - Balasubramanian, Niranjan
+AU  - Khot, Tushar
+AU  - Sabharwal, Ashish
+PY  - 2023
+T2  - Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+DO  - 10.18653/v1/2023.acl-long.557
+SP  - 10014
+EP  - 10037
+UR  - https://aclanthology.org/2023.acl-long.557/
+KW  - R03
+N1  - R03 · ACL (Vol. 1): 10014–10037 · §3–4；图 2、Retrieval Metric（10017–10018 页）；§5、图 3–4（10019 页）；Limitations（10022–10023 页）
+ER  -
+
+TY  - CPAPER
+ID  - R04
+TI  - Active Retrieval Augmented Generation
+AU  - Jiang, Zhengbao
+AU  - Xu, Frank
+AU  - Gao, Luyu
+AU  - Sun, Zhiqing
+AU  - Liu, Qian
+AU  - Dwivedi-Yu, Jane
+AU  - Yang, Yiming
+AU  - Callan, Jamie
+AU  - Neubig, Graham
+PY  - 2023
+T2  - Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing
+DO  - 10.18653/v1/2023.emnlp-main.495
+SP  - 7969
+EP  - 7992
+UR  - https://aclanthology.org/2023.emnlp-main.495/
+KW  - R04
+N1  - R04 · EMNLP: 7969–7992 · §3、图 1–3；§6、表 1–3、5、图 5；§9 Limitations（7975–7977 页）
+ER  -
+
+TY  - CPAPER
+ID  - R05
+TI  - Enabling Large Language Models to Generate Text with Citations
+AU  - Gao, Tianyu
+AU  - Yen, Howard
+AU  - Yu, Jiatong
+AU  - Chen, Danqi
+PY  - 2023
+T2  - Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing
+DO  - 10.18653/v1/2023.emnlp-main.398
+SP  - 6465
+EP  - 6488
+UR  - https://aclanthology.org/2023.emnlp-main.398/
+KW  - R05
+N1  - R05 · EMNLP: 6465–6488 · §3.3、图 3（6468–6469 页）；§5、表 4（6470 页）；§6 Human Evaluation、Limitations（6473–6474 页）
+ER  -
+
+TY  - CPAPER
+ID  - T01
+TI  - StreamingQA: A Benchmark for Adaptation to New Knowledge over Time in Question Answering Models
+AU  - Liska, Adam
+AU  - Kocisky, Tomas
+AU  - Gribovskaya, Elena
+AU  - Terzi, Tayfun
+AU  - Sezener, Eren
+AU  - Agrawal, Devang
+AU  - De Masson D’Autume, Cyprien
+AU  - Scholtes, Tim
+AU  - Zaheer, Manzil
+AU  - Young, Susannah
+AU  - Gilsenan-Mcmahon, Ellen
+AU  - Austin, Sophia
+AU  - Blunsom, Phil
+AU  - Lazaridou, Angeliki
+PY  - 2022
+T2  - International Conference on Machine Learning
+VL  - 162
+SP  - 13604
+EP  - 13622
+UR  - https://proceedings.mlr.press/v162/liska22a.html
+KW  - T01
+N1  - T01 · ICML, PMLR 162 · 表3、图4–5、附录表6
+ER  -
+
+TY  - JOUR
+ID  - T02
+TI  - A Question Answering Dataset for Temporal-Sensitive Retrieval-Augmented Generation
+AU  - Chen, Ziyang
+AU  - Min, Erxue
+AU  - Zhao, Xiang
+AU  - Li, Yunxin
+AU  - Jia, Xin
+AU  - Liao, Jinzhi
+AU  - Li, Jichao
+AU  - Wang, Shuaiqiang
+AU  - Hu, Baotian
+AU  - Yin, Dawei
+PY  - 2025
+JO  - Scientific Data
+VL  - 12
+IS  - 1
+DO  - 10.1038/s41597-025-06098-y
+SP  - 1855
+UR  - https://doi.org/10.1038/s41597-025-06098-y
+KW  - T02
+N1  - T02 · Scientific Data 12, 1855 · 表2–4、Technical Validation
+ER  -
+
+TY  - UNPB
+ID  - T03
+TI  - VersionRAG: Version-Aware Retrieval-Augmented Generation for Evolving Documents
+AU  - Stuhlmann, Linus
+AU  - Mathitharan, Kajaluxan
+AU  - Huwiler, Daniel
+AU  - Stockinger, Kurt
+AU  - Fürst, Jonathan
+PY  - 2026
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2510.08109v2
+KW  - T03
+N1  - T03 · arXiv v2（首发2025） · 表1–4、附录表16
+ER  -
+
+TY  - UNPB
+ID  - T04
+TI  - TimelyRAG: Semantic-Temporal Hybrid Retrieval for Time-Critical Question Answering in Overlapping-Evolving Documents
+AU  - Nam, Youngeun
+AU  - Kim, Joeun
+AU  - Song, Hwanjun
+AU  - Yoon, Susik
+AU  - Lee, Jae-Gil
+AU  - Lee, Byung Suk
+PY  - 2026
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2609.11572v1
+KW  - T04
+N1  - T04 · arXiv v1 · §3.3、图3、表1、3–4
+ER  -
+
+TY  - UNPB
+ID  - T05
+TI  - MemConflict: Evaluating Long-Term Memory Systems Under Memory Conflicts
+AU  - Tao, Zhen
+AU  - Zhao, Jinxiang
+AU  - Liu, Peng
+AU  - Xi, Dinghao
+AU  - Chen, Yanfang
+AU  - Xu, Wei
+AU  - Li, Zhiyu
+PY  - 2026
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2605.20926v1
+KW  - T05
+N1  - T05 · arXiv v1 · §3.7、式12、表2–5
+ER  -
+
+TY  - UNPB
+ID  - T06
+TI  - Stale, Misattributed, or Late: Where Personal Memory Fails Before Generation
+AU  - Deng, Haonan
+AU  - Sinchaisri, Park
+PY  - 2026
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2610.10265v1
+KW  - T06
+N1  - T06 · arXiv v1 · 表1–4及 Arms and inference
+ER  -
+
+TY  - UNPB
+ID  - V01
+TI  - Replicability Measures for Longitudinal Information Retrieval Evaluation
+AU  - Keller, Jüri
+AU  - Breuer, Timo
+AU  - Schaer, Philipp
+PY  - 2024
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2409.05417v1
+KW  - V01
+N1  - V01 · arXiv v1 · 核心查询集、图2、表1
+ER  -
+
+TY  - JOUR
+ID  - V02
+TI  - Survey Article: Inter-Coder Agreement for Computational Linguistics
+AU  - Artstein, Ron
+AU  - Poesio, Massimo
+PY  - 2008
+JO  - Computational Linguistics
+VL  - 34
+IS  - 4
+DO  - 10.1162/coli.07-034-R2
+SP  - 555
+EP  - 596
+UR  - https://aclanthology.org/J08-4004/
+KW  - V02
+N1  - V02 · Computational Linguistics 34(4), 555–596 · §2.3、§3.1–3.2
+ER  -
+
+TY  - JOUR
+ID  - V03
+TI  - Analyzing Dataset Annotation Quality Management in the Wild
+AU  - Klie, Jan-Christoph
+AU  - Eckart de Castilho, Richard
+AU  - Gurevych, Iryna
+PY  - 2024
+JO  - Computational Linguistics
+VL  - 50
+IS  - 3
+DO  - 10.1162/coli_a_00516
+SP  - 817
+EP  - 866
+UR  - https://aclanthology.org/2024.cl-3.1/
+KW  - V03
+N1  - V03 · Computational Linguistics 50(3), 817–866 · §5.7、§5.9、§6、§8
+ER  -
+
+TY  - UNPB
+ID  - V04
+TI  - AI Agents That Matter
+AU  - Kapoor, Sayash
+AU  - Stroebl, Benedikt
+AU  - Siegel, Zachary S.
+AU  - Nadgir, Nitya
+AU  - Narayanan, Arvind
+PY  - 2024
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2407.01502v1
+KW  - V04
+N1  - V04 · arXiv v1 · 表1、附录表A6、HumanEval与HotPotQA分析
+ER  -
+
+TY  - UNPB
+ID  - V05
+TI  - Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation
+AU  - Kapoor, Sayash
+AU  - Stroebl, Benedikt
+AU  - Kirgis, Peter
+AU  - Nadgir, Nitya
+AU  - Siegel, Zachary S
+AU  - Wei, Boyi
+AU  - Xue, Tianci
+AU  - Chen, Ziru
+AU  - Chen, Felix
+AU  - Utpala, Saiteja
+AU  - Ndzomga, Franck
+AU  - Oruganty, Dheeraj
+AU  - Luskin, Sophie
+AU  - Liu, Kangheng
+AU  - Yu, Botao
+AU  - Arora, Amit
+AU  - Hahm, Dongyoon
+AU  - Trivedi, Harsh
+AU  - Sun, Huan
+AU  - Lee, Juyong
+AU  - Jin, Tengjun
+AU  - Mai, Yifan
+AU  - Zhou, Yifei
+AU  - Zhu, Yuxuan
+AU  - Bommasani, Rishi
+AU  - Kang, Daniel
+AU  - Song, Dawn
+AU  - Henderson, Peter
+AU  - Su, Yu
+AU  - Liang, Percy
+AU  - Narayanan, Arvind
+PY  - 2025
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2510.11977v1
+KW  - V05
+N1  - V05 · arXiv v1 · 表2–3、图2及成本讨论
+ER  -
+
+TY  - UNPB
+ID  - V06
+TI  - Efficient Benchmarking of AI Agents
+AU  - Ndzomga, Franck
+PY  - 2026
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2603.23749v1
+KW  - V06
+N1  - V06 · arXiv v1 · 表1–3、LOSO协议
+ER  -
+
+TY  - UNPB
+ID  - V07
+TI  - Towards a Science of AI Agent Reliability
+AU  - Rabanser, Stephan
+AU  - Kapoor, Sayash
+AU  - Kirgis, Peter
+AU  - Liu, Kangheng
+AU  - Utpala, Saiteja
+AU  - Narayanan, Arvind
+PY  - 2026
+M3  - Preprint
+PB  - arXiv
+UR  - https://arxiv.org/abs/2602.16666v3
+KW  - V07
+N1  - V07 · arXiv v3 · 表1–2、§3.5、§4.1
+ER  -
