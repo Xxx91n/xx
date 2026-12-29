@@ -32,6 +32,9 @@ KW  - MX03
 TI  - When LLMs Lag Behind: Knowledge Conflicts from Evolving APIs in Code Generation
 AU  - Ashik, Ahmed Nusayer
 AU  - Wang, Shaowei
+AU  - Chen, Tse-Hsun
+AU  - Asaduzzaman, Muhammad
+AU  - Tian, Yuan
 PY  - 2026
 T2  - arXiv v1
 UR  - https://arxiv.org/abs/2604.09515v1
@@ -99,4 +102,3 @@ T2  - NeurIPS 2023
 UR  - https://arxiv.org/abs/2305.01210v3
 N1  - MX07 表1–3，贪心生成列
 ER  -
-
