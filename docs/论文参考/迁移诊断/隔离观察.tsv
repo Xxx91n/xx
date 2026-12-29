@@ -1,0 +1,54 @@
+探针	库	源版本	源返回或异常	源警告	目标版本	目标返回或异常	目标警告	单升环境	复跑及组合核对
+H1	httpx	0.27.2	False	无	0.28.0	TypeError Client.__init__() got an unexpected keyword argument 'proxies'	无	hx	一致
+H2	httpx	0.27.2	False	无	0.28.0	False	无	hx	一致
+H3	httpx	0.27.2	False	无	0.28.0	TypeError Client.__init__() got an unexpected keyword argument 'app'	无	hx	一致
+H4	httpx	0.27.2	b'{"x": 1, "y": 2}'	无	0.28.0	b'{"x":1,"y":2}'	无	hx	一致
+H5	httpx	0.27.2	{'x': 1, 'y': 2}	无	0.28.0	{'x': 1, 'y': 2}	无	hx	一致
+H6	httpx	0.27.2	False	DeprecationWarning	0.28.0	TypeError Client.__init__() got an unexpected keyword argument 'proxies'	无	hx	一致
+P1	pillow	9.5.0	[0, 83, 0]	DeprecationWarning	10.0.0	AttributeError module 'PIL.Image' has no attribute 'ANTIALIAS'	无	pi	一致
+P2	pillow	9.5.0	[0, 83, 0]	无	10.0.0	[0, 83, 0]	无	pi	一致
+P3	pillow	9.5.0	[0, 83, 0]	无	10.0.0	[0, 83, 0]	无	pi	一致
+P4	pillow	9.5.0	[0, 83, 0]	无	10.0.0	[0, 83, 0]	无	pi	一致
+P5	pillow	9.5.0	[0, 255, 0]	无	10.0.0	[0, 255, 0]	无	pi	一致
+P6	pillow	9.5.0	[0, 255, 0]	无	10.0.0	[0, 255, 0]	无	pi	一致
+P7	pillow	9.5.0	[0, 255, 0]	无	10.0.0	[0, 255, 0]	无	pi	一致
+C1	click	8.1.8	'out\n'	无	8.2.1	TypeError CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'	无	cl	一致
+C2	click	8.1.8	'out\nerr\n'	无	8.2.1	'out\n'	无	cl	一致
+C3	click	8.1.8	ValueError stderr not separately captured	无	8.2.1	'err\n'	无	cl	一致
+C4	click	8.1.8	'out\nerr\n'	无	8.2.1	'out\nerr\n'	无	cl	一致
+C5	click	8.1.8	'err\n'	无	8.2.1	TypeError CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'	无	cl	一致
+P8.0.0	pillow	9.5.0	[74, 0, 3]	无	10.0.0	[74, 0, 3]	无	pi	一致
+P8.0.1	pillow	9.5.0	[71, 0, 0]	无	10.0.0	[71, 0, 0]	无	pi	一致
+P8.0.2	pillow	9.5.0	[0, 0, 0]	无	10.0.0	[0, 0, 0]	无	pi	一致
+P8.1.0	pillow	9.5.0	[91, 0, 0]	无	10.0.0	[91, 0, 0]	无	pi	一致
+P8.1.1	pillow	9.5.0	[92, 0, 0]	无	10.0.0	[92, 0, 0]	无	pi	一致
+P8.1.2	pillow	9.5.0	[255, 0, 0]	无	10.0.0	[255, 0, 0]	无	pi	一致
+P8.2.0	pillow	9.5.0	[74, 31, 0]	无	10.0.0	[74, 31, 0]	无	pi	一致
+P8.2.1	pillow	9.5.0	[71, 28, 0]	无	10.0.0	[71, 28, 0]	无	pi	一致
+P8.2.2	pillow	9.5.0	[0, 0, 0]	无	10.0.0	[0, 0, 0]	无	pi	一致
+P8.3.0	pillow	9.5.0	[35, 67, 0]	无	10.0.0	[35, 67, 0]	无	pi	一致
+P8.3.1	pillow	9.5.0	[31, 65, 0]	无	10.0.0	[31, 65, 0]	无	pi	一致
+P8.3.2	pillow	9.5.0	[0, 0, 0]	无	10.0.0	[0, 0, 0]	无	pi	一致
+P8.4.0	pillow	9.5.0	[0, 83, 0]	无	10.0.0	[0, 83, 0]	无	pi	一致
+P8.4.1	pillow	9.5.0	[0, 83, 0]	无	10.0.0	[0, 83, 0]	无	pi	一致
+P8.4.2	pillow	9.5.0	[0, 255, 0]	无	10.0.0	[0, 255, 0]	无	pi	一致
+P8.5.0	pillow	9.5.0	[0, 67, 35]	无	10.0.0	[0, 67, 35]	无	pi	一致
+P8.5.1	pillow	9.5.0	[0, 65, 31]	无	10.0.0	[0, 65, 31]	无	pi	一致
+P8.5.2	pillow	9.5.0	[0, 0, 0]	无	10.0.0	[0, 0, 0]	无	pi	一致
+P8.6.0	pillow	9.5.0	[0, 31, 74]	无	10.0.0	[0, 31, 74]	无	pi	一致
+P8.6.1	pillow	9.5.0	[0, 28, 71]	无	10.0.0	[0, 28, 71]	无	pi	一致
+P8.6.2	pillow	9.5.0	[0, 0, 0]	无	10.0.0	[0, 0, 0]	无	pi	一致
+P8.7.0	pillow	9.5.0	[0, 0, 91]	无	10.0.0	[0, 0, 91]	无	pi	一致
+P8.7.1	pillow	9.5.0	[0, 0, 92]	无	10.0.0	[0, 0, 92]	无	pi	一致
+P8.7.2	pillow	9.5.0	[0, 0, 255]	无	10.0.0	[0, 0, 255]	无	pi	一致
+P8.8.0	pillow	9.5.0	[3, 0, 74]	无	10.0.0	[3, 0, 74]	无	pi	一致
+P8.8.1	pillow	9.5.0	[0, 0, 71]	无	10.0.0	[0, 0, 71]	无	pi	一致
+P8.8.2	pillow	9.5.0	[0, 0, 0]	无	10.0.0	[0, 0, 0]	无	pi	一致
+H7	httpx	0.27.2	(200, '/probe')	DeprecationWarning	0.28.0	TypeError Client.__init__() got an unexpected keyword argument 'app'	无	hx	一致
+H8	httpx	0.27.2	(200, '/probe')	无	0.28.0	(200, '/probe')	无	hx	一致
+P9.0.0	pillow	9.5.0	[(74, 0, 0), (0, 0, 0), (3, 0, 0)]	无	10.0.0	[(74, 0, 0), (0, 0, 0), (3, 0, 0)]	无	pi	一致
+P9.0.1	pillow	9.5.0	[(71, 0, 0), (0, 0, 0), (0, 0, 0)]	无	10.0.0	[(71, 0, 0), (0, 0, 0), (0, 0, 0)]	无	pi	一致
+P9.0.2	pillow	9.5.0	[(74, 0, 0), (0, 0, 0), (3, 0, 0)]	无	10.0.0	[(74, 0, 0), (0, 0, 0), (3, 0, 0)]	无	pi	一致
+P9.4.0	pillow	9.5.0	[(0, 0, 0), (83, 0, 0), (0, 0, 0)]	无	10.0.0	[(0, 0, 0), (83, 0, 0), (0, 0, 0)]	无	pi	一致
+P9.4.1	pillow	9.5.0	[(0, 0, 0), (83, 0, 0), (0, 0, 0)]	无	10.0.0	[(0, 0, 0), (83, 0, 0), (0, 0, 0)]	无	pi	一致
+P9.4.2	pillow	9.5.0	[(0, 0, 0), (83, 0, 0), (0, 0, 0)]	无	10.0.0	[(0, 0, 0), (83, 0, 0), (0, 0, 0)]	无	pi	一致
